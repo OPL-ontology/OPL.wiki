@@ -1,4 +1,4 @@
-** Release Version 2.1 **
+# Release Version 2.1
  
  - [Download](https://opl-ontology.googlecode.com/svn/trunk/release/20120907/opl_inferred.owl)
  - Release date: 09/07/2012
@@ -7,19 +7,19 @@
    1. IRIs of OBO foundry ontologies terms were updated to new OBO foundry recommended format
    1. BFO 1.1 and its compatible IAO ontology-metadata.owl were used and merged in this version
     
-** Release Version 2.0 **
+# Release Version 2.0
  
  - [Download](http://opl-ontology.googlecode.com/svn/trunk/release/20110927/opl_inferred_version_v2.0.owl)
  - Release date: 10/06/2011
  - Notes: has been listed as OBO foundry candidate ontology
 
-** Release Version 1.0 ** 
+# Release Version 1.0  
  
  - [Download](https://opl-ontology.googlecode.com/svn/trunk/release/20110614/opl_inferred_v1.0.owl)
  - Release date: 06/14/2011
  - Notes: Using BFO 1.1 as upper ontology and IAO for ontology metadata, all the terms have been assigned IDs in OBO foundry ontologies required format
 
-** Release Version 0.10 ** 
+# Release Version 0.10 
  
  - [Download](https://opl-ontology.googlecode.com/svn/trunk/release/20090305/ParasiteLifecycle_v0.10.owl)
  - Release date: 03/07/2009
