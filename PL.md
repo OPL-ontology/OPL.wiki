@@ -1,0 +1,1 @@
+Please check [Trykipedia](http://wiki.knoesis.org/index.php/Ontology_for_Parasite_Life_Cycle) site for details on OPL including all the terms and definitions.
