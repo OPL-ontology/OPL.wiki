@@ -1,6 +1,7 @@
 ### Release Version 2.1
  
  - [Download](https://github.com/OPL-ontology/OPL/tree/master/release/20120907/opl_inferred.owl)
+ - versionIRI: http://purl.obolibrary.org/obo/opl/2012-09-07/opl.owl
  - Release date: 09/07/2012
  - Notes:
    1. 22 newly added Plasmodium falciparum life cycle related terms, details see [new terms file](https://opl-ontology.googlecode.com/svn/trunk/doc/newIDs_20120907.tab)
