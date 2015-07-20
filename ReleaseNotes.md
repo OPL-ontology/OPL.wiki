@@ -10,18 +10,20 @@
     
 ### Release Version 2.0
  
- - [Download](https://github.com/OPL-ontology/OPL/tree/master/release/20110927/opl_inferred_version_v2.0.owl)
+ - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20110927/opl_inferred_version_v2.0.owl)
+ - versionIRI: http://purl.obolibrary.org/obo/opl/2011-09-27/opl.owl
  - Release date: 10/06/2011
  - Notes: has been listed as OBO foundry candidate ontology
 
 ### Release Version 1.0  
  
- - [Download](https://github.com/OPL-ontology/OPL/tree/master/release/20110614/opl_inferred_v1.0.owl)
+ - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20110614/opl_inferred_v1.0.owl)
+ - versionIRI: http://purl.obolibrary.org/obo/opl/2011-06-14/opl.owl
  - Release date: 06/14/2011
  - Notes: Using BFO 1.1 as upper ontology and IAO for ontology metadata, all the terms have been assigned IDs in OBO foundry ontologies required format
 
 ### Release Version 0.10 
  
- - [Download](https://github.com/OPL-ontology/OPL/tree/master/release/20090305/ParasiteLifecycle_v0.10.owl)
+ - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20090305/ParasiteLifecycle_v0.10.owl)
  - Release date: 03/07/2009
  - Notes: not use upper level ontology
