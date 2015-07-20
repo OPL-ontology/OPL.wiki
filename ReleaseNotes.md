@@ -1,3 +1,12 @@
+### Release 2015-06-09
+ 
+ - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20150609/opl_inferred.owl)
+ - versionIRI: http://purl.obolibrary.org/obo/opl/2015-06-09/opl.owl
+ - Release date: 06/09/2015
+ - Notes:
+   1. Transit from BFO 1.1 to BFO 2.0
+   1. Add two new terms requested by EuPathDB ('parasite lifecycle in host liver stage' and ‘asexual lifecycle in host red blood cell stage')
+
 ### Release Version 2.1
  
  - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20120907/opl_inferred.owl)
