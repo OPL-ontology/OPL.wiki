@@ -1,3 +1,8 @@
+### Release 2019-07-21
+ - [Download and Release notes](https://github.com/OPL-ontology/OPL/releases/tag/v2019-07-12)
+ - versionIRI: http://purl.obolibrary.org/obo/opl/2019-07-12/opl.owl
+ - Release date: 07/12/2019
+
 ### Release 2015-06-09
  
  - [Download](https://raw.githubusercontent.com/OPL-ontology/OPL/master/release/20150609/opl_inferred.owl)
