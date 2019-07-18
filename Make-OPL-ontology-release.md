@@ -11,7 +11,7 @@
 * Rerun Makefile if any changes made in the development version.
 
 3. **Go through Github release process**
-  * Click ['release'](https://github.com/OPL-ontology/OPL/releases) at top menu bar at OPL-ontology/OPL page or go to page: https://github.com/OPL-ontology/OPL/releases
+  * Click ['releases'](https://github.com/OPL-ontology/OPL/releases) at top menu bar at OPL-ontology/OPL page or go to page: https://github.com/OPL-ontology/OPL/releases
   * Click 'draft a new release' button on the release page
   * Fill the release associated information in the form 
        * Provide the release date in the format vYYYY-MM-DD as tag version (v stands for version, following the year(YYYY), month(MM) and day(DD) that the release file generated)
